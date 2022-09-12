@@ -1,0 +1,4 @@
+HTTPAPI:
+- /command
+- /place
+- /query
