@@ -1,4 +1,8 @@
-HTTPAPI:
+HTTP API:
 - /command
-- /place
+- /place (alias:waymark)
 - /query
+
+WEBHOOK:
+- ChatMessage
+- PartyFinderListing
