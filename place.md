@@ -1,6 +1,7 @@
 a set of place method or post json to place waymark
 
 some waymark presets [here](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki)
+
 place method:
 - *Json (PaisleyPark style like echo of method now/tmp)
 - save (alias: backup)
